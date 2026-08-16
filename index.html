@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Button Groups</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-md-12">
+
+      <h2 class="text-center mb-4">Bootstrap 4 Button Groups</h2>
+
+      <!-- Basic Button Group -->
+      <h5>1. Basic Button Group</h5>
+      <div class="btn-group mb-4">
+        <button class="btn btn-primary">Left</button>
+        <button class="btn btn-primary">Center</button>
+        <button class="btn btn-primary">Right</button>
+      </div>
+
+      <!-- Button Toolbar -->
+      <h5>2. Button Toolbar</h5>
+      <div class="btn-toolbar mb-4">
+        <div class="btn-group mr-2">
+          <button class="btn btn-secondary">1</button>
+          <button class="btn btn-secondary">2</button>
+          <button class="btn btn-secondary">3</button>
+        </div>
+
+        <div class="btn-group">
+          <button class="btn btn-success">A</button>
+          <button class="btn btn-success">B</button>
+        </div>
+      </div>
+
+      <!-- Vertical Button Group -->
+      <h5>3. Vertical Button Group</h5>
+      <div class="btn-group-vertical mb-4">
+        <button class="btn btn-info">Home</button>
+        <button class="btn btn-info">Profile</button>
+        <button class="btn btn-info">Settings</button>
+      </div>
+
+      <!-- Dropdown Button Group -->
+      <h5>4. Button Group with Dropdown</h5>
+      <div class="btn-group mb-4">
+        <button class="btn btn-warning">Action</button>
+
+        <button type="button"
+                class="btn btn-warning dropdown-toggle dropdown-toggle-split"
+                data-toggle="dropdown">
+        </button>
+
+        <div class="dropdown-menu">
+          <a class="dropdown-item" href="#">Edit</a>
+          <a class="dropdown-item" href="#">Delete</a>
+        </div>
+      </div>
+
+      <!-- Nested Button Group -->
+      <h5>5. Nested Button Group</h5>
+      <div class="btn-group">
+        <button class="btn btn-dark">1</button>
+        <button class="btn btn-dark">2</button>
+
+        <div class="btn-group">
+          <button class="btn btn-dark dropdown-toggle" data-toggle="dropdown">
+            More
+          </button>
+
+          <div class="dropdown-menu">
+            <a class="dropdown-item" href="#">Option 1</a>
+            <a class="dropdown-item" href="#">Option 2</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
